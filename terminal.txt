@@ -1,0 +1,100 @@
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty
+$ mkdir vs-lab-6
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty
+$ cd vs-lab-6
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab-6
+$ git init -b main
+Initialized empty Git repository in C:/Users/user/Desktop/dolgi/Introduction In specialty/vs-lab-6/.git/
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab-6 (main)
+$ git config user.name acwarqq
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab-6 (main)
+$ git config user.email ievlevios65@gmail.com
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab-6 (main)
+$ git remote add origin git@github.com:acwarqq/vs-lab-6.git
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab-6 (main)
+$ git remote add origin git@github.com:acwarqq/vs-lab6.git
+error: remote origin already exists.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab-6 (main)
+$ git remote set-url origin git@github.com:acwarqq/vs-lab6.git
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab-6 (main)
+$ git remote -v
+origin  git@github.com:acwarqq/vs-lab6.git (fetch)
+origin  git@github.com:acwarqq/vs-lab6.git (push)
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab-6 (main)
+$ mv vs-lab-6 vs-lab6
+mv: cannot stat 'vs-lab-6': No such file or directory
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab-6 (main)
+$ cd ..
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty
+$ mv vs-lab-6 vs-lab6
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty
+$ cd vs-lab6
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab6 (main)
+$ code .
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab6 (main)
+$ git add lab6-1.md
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab6 (main)
+$ git commit -m "docs: add lab6-1 markdown file"
+[main (root-commit) 50db68b] docs: add lab6-1 markdown file
+ 1 file changed, 19 insertions(+)
+ create mode 100644 lab6-1.md
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab6 (main)
+$ git push -u origin main
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Delta compression using up to 20 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 817 bytes | 817.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To github.com:acwarqq/vs-lab6.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab6 (main)
+$ git checkout -b feat/lab6-2
+Switched to a new branch 'feat/lab6-2'
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab6 (feat/lab6-2)
+$ git add lab4-2.md
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab6 (feat/lab6-2)
+$ git commit -m "docs: add lab4-2 markdown file"
+[feat/lab6-2 f3fb55e] docs: add lab4-2 markdown file
+ 1 file changed, 20 insertions(+)
+ create mode 100644 lab4-2.md
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab6 (feat/lab6-2)
+$ git push -u origin feat/lab6-2
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 20 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 805 bytes | 805.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote:
+remote: Create a pull request for 'feat/lab6-2' on GitHub by visiting:
+remote:      https://github.com/acwarqq/vs-lab6/pull/new/feat/lab6-2
+remote:
+        To github.com:acwarqq/vs-lab6.git
+ * [new branch]      feat/lab6-2 -> feat/lab6-2
+branch 'feat/lab6-2' set up to track 'origin/feat/lab6-2'.
+
+user@DESKTOP-0JMOKGL MINGW64 ~/Desktop/dolgi/Introduction In specialty/vs-lab6 (feat/lab6-2)
+$
